@@ -1,100 +1,109 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:07111F,50:0B3B46,100:07111F&text=MUHAMMAD%20ASIM%20CHATTHA&fontColor=E6FFFB&fontSize=36&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20SECURITY%20%7C%20SYSTEMS&descColor=67E8F9&descSize=13&descAlignY=64&animation=fadeIn" width="100%" alt="Muhammad Asim Chattha — Software Engineer" />
+<img src="assets/hero.svg" width="100%" alt="Muhammad Asim Chattha — cyber anime profile banner with a neon kitsune mask" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&height=35&lines=Building+reliable+software+and+secure+systems;Backend+%7C+Cloud+%7C+Cybersecurity;Always+learning.+Always+building." alt="Animated introduction" />
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/chmuhammadasim/chmuhammadasim/main/assets/tagline-mobile.svg" />
+  <img src="assets/tagline.svg" width="100%" alt="Full-stack engineer — security-minded builder — always building" />
+</picture>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=flat-square&logo=github)](https://github.com/chmuhammadasim)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-asim-chattha)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadasimchattha@gmail.com)
-[![Website](https://img.shields.io/badge/Website-Portfolio-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://netra-link.com)
+[![GitHub](https://img.shields.io/badge/GitHub-follow-C2186E?style=for-the-badge&logo=github&logoColor=white&labelColor=05070D)](https://github.com/chmuhammadasim)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0E7490?style=for-the-badge&labelColor=05070D)](https://www.linkedin.com/in/muhammad-asim-chattha)
+[![Email](https://img.shields.io/badge/Email-say_hello-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=05070D)](mailto:muhammadasimchattha@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070D)](https://netra-link.com)
 
 </div>
 
----
+<img src="assets/section-01.svg" width="100%" alt="01 — About me" />
 
-## About me
+```bash
+$ whoami
+muhammad-asim-chattha
+
+$ cat role.txt
+Software Engineer @ SNSKIES Pvt Ltd · Islamabad, PK
+Focus → backend, cloud, cybersecurity, systems
+
+$ ./status --verbose
+[ONLINE] Building secure, observable systems.
+```
 
 I'm a Software Engineer at **SNSKIES Pvt Ltd**, based in Islamabad, Pakistan. I build software across the stack, with a strong interest in backend engineering, cybersecurity, cloud infrastructure, and systems design.
 
 I enjoy turning complex requirements into practical, maintainable solutions — from application interfaces and APIs to infrastructure and security-focused platforms.
 
-- **Primary focus:** Backend and full-stack engineering
-- **Interested in:** Cybersecurity, cloud, distributed systems, and automation
-- **Approach:** Secure by design, observable in production, maintainable over time
+> 「コードは刃、静かに強く。」
+>
+> **Code is a blade — quiet, sharp, precise.**
 
-## What I work on
+<img src="assets/section-02.svg" width="100%" alt="02 — What I build" />
 
-| Area | Focus |
-|---|---|
-| **Application development** | Web applications, APIs, authentication, and mobile apps |
-| **Backend engineering** | Service design, databases, integrations, and performance |
-| **Cybersecurity** | Endpoint security, identity, privileged access, and telemetry |
-| **Cloud & infrastructure** | Linux, containers, networking, and deployment |
-| **Systems** | Distributed architecture, reliability, and observability |
-| **Applied AI** | Machine learning and intelligent application features |
+- **`01` Application development** — Web applications, APIs, authentication, and mobile apps.
+- **`02` Backend engineering** — Service design, databases, integrations, and performance.
+- **`03` Cybersecurity** — Endpoint security, identity, privileged access, and telemetry.
+- **`04` Cloud & infrastructure** — Linux, containers, networking, and deployment.
+- **`05` Systems** — Distributed architecture, reliability, and observability.
+- **`06` Applied AI** — Machine learning and intelligent application features.
 
-## Tech stack
+<img src="assets/section-03.svg" width="100%" alt="03 — Tech stack" />
 
-**Languages**
+**LANGUAGES**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-222?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-222?style=flat-square&logo=typescript)
-![Python](https://img.shields.io/badge/Python-222?style=flat-square&logo=python)
-![Go](https://img.shields.io/badge/Go-222?style=flat-square&logo=go)
-![C](https://img.shields.io/badge/C-222?style=flat-square&logo=c)
-![C++](https://img.shields.io/badge/C%2B%2B-222?style=flat-square&logo=cplusplus)
-![Dart](https://img.shields.io/badge/Dart-222?style=flat-square&logo=dart)
-![Solidity](https://img.shields.io/badge/Solidity-222?style=flat-square&logo=solidity)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB)
+![Go](https://img.shields.io/badge/Go-0B1220?style=flat-square&logo=go&logoColor=00ADD8)
+![C](https://img.shields.io/badge/C-0B1220?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C%2B%2B-0B1220?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Dart](https://img.shields.io/badge/Dart-0B1220?style=flat-square&logo=dart&logoColor=0175C2)
+![Solidity](https://img.shields.io/badge/Solidity-0B1220?style=flat-square&logo=solidity&logoColor=A5B4CB)
 
-**Frontend & backend**
+**FRONTEND & BACKEND**
 
-![React](https://img.shields.io/badge/React-222?style=flat-square&logo=react)
-![Angular](https://img.shields.io/badge/Angular-222?style=flat-square&logo=angular)
-![Node.js](https://img.shields.io/badge/Node.js-222?style=flat-square&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-222?style=flat-square&logo=express)
-![Vite](https://img.shields.io/badge/Vite-222?style=flat-square&logo=vite)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-222?style=flat-square&logo=tailwindcss)
-![.NET](https://img.shields.io/badge/.NET-222?style=flat-square&logo=dotnet)
+![React](https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-0B1220?style=flat-square&logo=angular&logoColor=DD0031)
+![Node.js](https://img.shields.io/badge/Node.js-0B1220?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-0B1220?style=flat-square&logo=express&logoColor=FFFFFF)
+![Vite](https://img.shields.io/badge/Vite-0B1220?style=flat-square&logo=vite&logoColor=646CFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1220?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![.NET](https://img.shields.io/badge/.NET-0B1220?style=flat-square&logo=dotnet&logoColor=512BD4)
 
-**Databases & data**
+**DATABASES & DATA**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222?style=flat-square&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-222?style=flat-square&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-222?style=flat-square&logo=mysql)
-![Firebase](https://img.shields.io/badge/Firebase-222?style=flat-square&logo=firebase)
-![Oracle](https://img.shields.io/badge/Oracle-222?style=flat-square&logo=oracle)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-222?style=flat-square&logo=clickhouse)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0B1220?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=4479A1)
+![Firebase](https://img.shields.io/badge/Firebase-0B1220?style=flat-square&logo=firebase&logoColor=FFCA28)
+![Oracle](https://img.shields.io/badge/Oracle-0B1220?style=flat-square&logo=oracle&logoColor=F80000)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-0B1220?style=flat-square&logo=clickhouse&logoColor=FFDA00)
 
-**Cloud, DevOps & mobile**
+**CLOUD, DEVOPS & MOBILE**
 
-![Linux](https://img.shields.io/badge/Linux-222?style=flat-square&logo=linux)
-![Docker](https://img.shields.io/badge/Docker-222?style=flat-square&logo=docker)
-![Nginx](https://img.shields.io/badge/Nginx-222?style=flat-square&logo=nginx)
-![AWS](https://img.shields.io/badge/AWS-222?style=flat-square&logo=amazonaws)
-![Git](https://img.shields.io/badge/Git-222?style=flat-square&logo=git)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-222?style=flat-square&logo=githubactions)
-![Flutter](https://img.shields.io/badge/Flutter-222?style=flat-square&logo=flutter)
-![Android](https://img.shields.io/badge/Android-222?style=flat-square&logo=android)
+![Linux](https://img.shields.io/badge/Linux-0B1220?style=flat-square&logo=linux&logoColor=FCC624)
+![Docker](https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=2496ED)
+![Nginx](https://img.shields.io/badge/Nginx-0B1220?style=flat-square&logo=nginx&logoColor=009639)
+![AWS](https://img.shields.io/badge/AWS-0B1220?style=flat-square&logo=amazonaws&logoColor=FF9900)
+![Git](https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=F05032)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B1220?style=flat-square&logo=githubactions&logoColor=2088FF)
+![Flutter](https://img.shields.io/badge/Flutter-0B1220?style=flat-square&logo=flutter&logoColor=02569B)
+![Android](https://img.shields.io/badge/Android-0B1220?style=flat-square&logo=android&logoColor=34A853)
 
-## Security interests
+<img src="assets/section-04.svg" width="100%" alt="04 — Security protocols" />
 
-| Domain | Technologies & concepts |
-|---|---|
-| **Endpoint security** | Native agents, telemetry, file integrity, compliance |
-| **Identity security** | PAM, MFA, access control, auditing |
-| **Network security** | VPN, DNS, firewall, proxy |
-| **Security operations** | SIEM integration, alerting, threat monitoring |
+- **`01` Endpoint security** — Native agents, telemetry, file integrity, compliance.
+- **`02` Identity security** — PAM, MFA, access control, auditing.
+- **`03` Network security** — VPN, DNS, firewall, proxy.
+- **`04` Security operations** — SIEM integration, alerting, threat monitoring.
 
-## Engineering principles
+<img src="assets/section-05.svg" width="100%" alt="05 — Engineering principles" />
 
-- **Security first:** Think about trust boundaries and threats early.
-- **Keep systems understandable:** Choose maintainable designs over needless complexity.
-- **Automate repeatable work:** Make deployments and operational tasks consistent.
-- **Observe what you build:** Use telemetry and logs to understand system behavior.
-- **Plan for failure:** Build recovery and resilience into the design.
+1. **Security first** — Think about trust boundaries and threats early.
+2. **Keep systems understandable** — Choose maintainable designs over needless complexity.
+3. **Automate repeatable work** — Make deployments and operational tasks consistent.
+4. **Observe what you build** — Use telemetry and logs to understand system behavior.
+5. **Plan for failure** — Build recovery and resilience into the design.
 
-## Currently learning
+**CURRENTLY LEARNING**
 
 - Go and high-performance backend systems
 - Distributed and event-driven architecture
@@ -102,44 +111,38 @@ I enjoy turning complex requirements into practical, maintainable solutions — 
 - Native systems programming
 - AI/ML integration and advanced system design
 
-## GitHub
+<img src="assets/section-06.svg" width="100%" alt="06 — GitHub telemetry" />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=chmuhammadasim&show_icons=true&hide_border=true&theme=transparent&title_color=0D9488&icon_color=0D9488&text_color=8B949E" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chmuhammadasim&layout=compact&hide_border=true&theme=transparent&title_color=0D9488&text_color=8B949E" height="165" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chmuhammadasim&theme=material_palenight" height="200" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chmuhammadasim&theme=material_palenight" height="200" alt="Most used languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=chmuhammadasim&hide_border=true&theme=transparent&ring=0D9488&fire=0D9488&currStreakLabel=0D9488" width="70%" alt="GitHub contribution streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chmuhammadasim&theme=material_palenight" height="200" alt="GitHub profile summary" />
 
 <br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chmuhammadasim&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
-
-</div>
-
-## Contribution animation
-
-<div align="center">
 
 <img src="https://raw.githubusercontent.com/chmuhammadasim/chmuhammadasim/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
 
 </div>
 
-## Connect
+<img src="assets/section-07.svg" width="100%" alt="07 — Establish uplink" />
 
 <div align="center">
 
 **Have an interesting engineering or security problem? Let's connect.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-chmuhammadasim-161B22?style=for-the-badge&logo=github)](https://github.com/chmuhammadasim)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-asim-chattha)
-[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadasimchattha@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://netra-link.com)
+[![GitHub](https://img.shields.io/badge/GitHub-follow-C2186E?style=for-the-badge&logo=github&logoColor=white&labelColor=05070D)](https://github.com/chmuhammadasim)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0E7490?style=for-the-badge&labelColor=05070D)](https://www.linkedin.com/in/muhammad-asim-chattha)
+[![Email](https://img.shields.io/badge/Email-say_hello-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=05070D)](mailto:muhammadasimchattha@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070D)](https://netra-link.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:0F766E,100:07111F" width="100%" alt="Footer decoration" />
+<br/>
 
-<sub>BUILD · SECURE · OBSERVE · IMPROVE</sub>
+<img src="assets/footer.svg" width="100%" alt="Neon skyline footer — Build, Secure, Observe, Improve" />
+
+<sub>BUILD // SECURE // OBSERVE // IMPROVE<br/>MUHAMMAD ASIM CHATTHA · ISLAMABAD, PK</sub>
 
 </div>

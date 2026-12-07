@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write   # ← fixes exit code 128
@@ -17,7 +20,7 @@ jobs:
         with:
           github_user_name: chmuhammadasim
           outputs: |
-            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake.svg?color_snake=%23FF2E97&color_dots=%2316202E,%230E2A3A,%230E7490,%2322D3EE,%23FF2E97
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Push to output branch

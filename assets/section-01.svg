@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-labelledby="secTitle">
+  <title id="secTitle">ABOUT ME — section 01</title>
+  
+  <style>
+    .pulse{animation:pulse 3.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+    .mono{font-family:'JetBrains Mono','Cascadia Mono',Consolas,'Segoe UI Mono',Menlo,monospace}
+    .jp{font-family:'Yu Gothic','Hiragino Sans','Noto Sans JP','Microsoft YaHei',sans-serif}
+  </style>
+  <defs>
+    <clipPath id="panel"><path d="M36 12 H1180 V104 L1164 120 H20 V28 Z"/></clipPath>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#22D3EE" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="titleGrad" x1="60" y1="60" x2="900" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4FBFF"/>
+      <stop offset=".65" stop-color="#D9FBFF"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="62" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".7"/>
+      <stop offset=".55" stop-color="#22D3EE" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="40" x2="0" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity=".1"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <path d="M36 12 H1180 V104 L1164 120 H20 V28 Z" fill="#050812" stroke="#22D3EE" stroke-opacity=".24"/>
+  <rect x="20" y="12" width="1160" height="108" fill="url(#grid)" clip-path="url(#panel)"/>
+  <line x1="36" y1="12" x2="1180" y2="12" stroke="#F4FBFF" stroke-opacity=".05"/>
+
+  <rect x="20" y="40" width="4" height="72" fill="url(#bar)"/>
+  <rect x="20" y="40" width="4" height="10" fill="#22D3EE"/>
+
+  <g class="mono">
+    <text x="64" y="45" font-size="11" letter-spacing="3" fill="#67E8F9">01 // PROFILE</text>
+    <text x="1128" y="45" text-anchor="end" font-size="9.5" letter-spacing="2.4" fill="#8B9BB4">SYS.01 // ACTIVE</text>
+  </g>
+
+  <path d="M64.3 98V75.1Q64.3 73.5 65.1 72.2Q65.9 70.8 67.3 70Q68.6 69.2 70.2 69.2H87.2Q88.8 69.2 90.1 70Q91.5 70.8 92.3 72.2Q93.1 73.5 93.1 75.1V98H86.8V88.7H70.5V98H64.3ZM70.5 82.5H86.8V75.4Q86.8 75.4 86.8 75.4Q86.8 75.4 86.8 75.4H70.5Q70.5 75.4 70.5 75.4Q70.5 75.4 70.5 75.4V82.5Z M99.8 98V69.2H121.6Q123.2 69.2 124.5 70Q125.8 70.8 126.7 72.2Q127.5 73.5 127.5 75.1V80.5Q127.5 81 127.4 81.5Q127.4 82 127.2 82.4Q127.8 83.1 128.2 84.1Q128.6 85.1 128.6 86.1V92.1Q128.6 93.7 127.8 95.1Q127 96.4 125.6 97.2Q124.3 98 122.6 98H99.8ZM106 91.8H122.3Q122.3 91.8 122.3 91.8Q122.3 91.8 122.3 91.8V86.5Q122.3 86.5 122.3 86.5Q122.3 86.5 122.3 86.5H106Q106 86.5 106 86.5Q106 86.5 106 86.5V91.8Q106 91.8 106 91.8Q106 91.8 106 91.8ZM106 80.2H121.2Q121.2 80.2 121.2 80.2Q121.2 80.2 121.2 80.2V75.4Q121.2 75.4 121.2 75.4Q121.2 75.4 121.2 75.4H106Q106 75.4 106 75.4Q106 75.4 106 75.4V80.2Q106 80.2 106 80.2Q106 80.2 106 80.2Z M140.8 98Q139.2 98 137.8 97.2Q136.5 96.4 135.7 95.1Q134.9 93.7 134.9 92.1V75.1Q134.9 73.5 135.7 72.2Q136.5 70.8 137.8 70Q139.2 69.2 140.8 69.2H157.8Q159.4 69.2 160.7 70Q162 70.8 162.9 72.2Q163.7 73.5 163.7 75.1V92.1Q163.7 93.7 162.9 95.1Q162 96.4 160.7 97.2Q159.4 98 157.8 98ZM141.1 91.8H157.4Q157.4 91.8 157.4 91.8Q157.4 91.8 157.4 91.8V75.4Q157.4 75.4 157.4 75.4Q157.4 75.4 157.4 75.4H141.1Q141.1 75.4 141.1 75.4Q141.1 75.4 141.1 75.4V91.8Q141.1 91.8 141.1 91.8Q141.1 91.8 141.1 91.8Z M175.9 98Q174.3 98 172.9 97.2Q171.6 96.4 170.8 95.1Q170 93.7 170 92.1V69.2H176.2V91.8Q176.2 91.8 176.2 91.8Q176.2 91.8 176.2 91.8H192.5Q192.5 91.8 192.5 91.8Q192.5 91.8 192.5 91.8V69.2H198.8V92.1Q198.8 93.7 198 95.1Q197.2 96.4 195.8 97.2Q194.5 98 192.9 98H175.9Z M215 98V75.4H203.8V69.2H232.6V75.4H221.3V98Z M252.4 98V69.2H258.8L268.6 80.8L278.3 69.2H284.8V98H278.5V78.7L268.6 90.5L258.6 78.7V98Z M291.6 98V69.2H318.2V75.4H297.9V80.5H314.3V86.7H297.9V91.8H318.2V98Z" fill="#22D3EE" opacity=".13" filter="url(#soft)"/>
+  <path d="M64.3 98V75.1Q64.3 73.5 65.1 72.2Q65.9 70.8 67.3 70Q68.6 69.2 70.2 69.2H87.2Q88.8 69.2 90.1 70Q91.5 70.8 92.3 72.2Q93.1 73.5 93.1 75.1V98H86.8V88.7H70.5V98H64.3ZM70.5 82.5H86.8V75.4Q86.8 75.4 86.8 75.4Q86.8 75.4 86.8 75.4H70.5Q70.5 75.4 70.5 75.4Q70.5 75.4 70.5 75.4V82.5Z M99.8 98V69.2H121.6Q123.2 69.2 124.5 70Q125.8 70.8 126.7 72.2Q127.5 73.5 127.5 75.1V80.5Q127.5 81 127.4 81.5Q127.4 82 127.2 82.4Q127.8 83.1 128.2 84.1Q128.6 85.1 128.6 86.1V92.1Q128.6 93.7 127.8 95.1Q127 96.4 125.6 97.2Q124.3 98 122.6 98H99.8ZM106 91.8H122.3Q122.3 91.8 122.3 91.8Q122.3 91.8 122.3 91.8V86.5Q122.3 86.5 122.3 86.5Q122.3 86.5 122.3 86.5H106Q106 86.5 106 86.5Q106 86.5 106 86.5V91.8Q106 91.8 106 91.8Q106 91.8 106 91.8ZM106 80.2H121.2Q121.2 80.2 121.2 80.2Q121.2 80.2 121.2 80.2V75.4Q121.2 75.4 121.2 75.4Q121.2 75.4 121.2 75.4H106Q106 75.4 106 75.4Q106 75.4 106 75.4V80.2Q106 80.2 106 80.2Q106 80.2 106 80.2Z M140.8 98Q139.2 98 137.8 97.2Q136.5 96.4 135.7 95.1Q134.9 93.7 134.9 92.1V75.1Q134.9 73.5 135.7 72.2Q136.5 70.8 137.8 70Q139.2 69.2 140.8 69.2H157.8Q159.4 69.2 160.7 70Q162 70.8 162.9 72.2Q163.7 73.5 163.7 75.1V92.1Q163.7 93.7 162.9 95.1Q162 96.4 160.7 97.2Q159.4 98 157.8 98ZM141.1 91.8H157.4Q157.4 91.8 157.4 91.8Q157.4 91.8 157.4 91.8V75.4Q157.4 75.4 157.4 75.4Q157.4 75.4 157.4 75.4H141.1Q141.1 75.4 141.1 75.4Q141.1 75.4 141.1 75.4V91.8Q141.1 91.8 141.1 91.8Q141.1 91.8 141.1 91.8Z M175.9 98Q174.3 98 172.9 97.2Q171.6 96.4 170.8 95.1Q170 93.7 170 92.1V69.2H176.2V91.8Q176.2 91.8 176.2 91.8Q176.2 91.8 176.2 91.8H192.5Q192.5 91.8 192.5 91.8Q192.5 91.8 192.5 91.8V69.2H198.8V92.1Q198.8 93.7 198 95.1Q197.2 96.4 195.8 97.2Q194.5 98 192.9 98H175.9Z M215 98V75.4H203.8V69.2H232.6V75.4H221.3V98Z M252.4 98V69.2H258.8L268.6 80.8L278.3 69.2H284.8V98H278.5V78.7L268.6 90.5L258.6 78.7V98Z M291.6 98V69.2H318.2V75.4H297.9V80.5H314.3V86.7H297.9V91.8H318.2V98Z" fill="url(#titleGrad)"/>
+
+  <text class="jp" x="1128" y="84" text-anchor="end" font-size="15" letter-spacing="4" fill="#FF7AC6" fill-opacity=".8">プロフィール</text>
+  <g stroke="#22D3EE" stroke-opacity=".5">
+    <path d="M1032 100 H1074" stroke-width="1"/>
+    <circle class="pulse" cx="1082" cy="100" r="2.2" fill="#6EE7B7" stroke="none"/>
+  </g>
+
+  <line x1="62" y1="112" x2="1180" y2="112" stroke="url(#rule)"/>
+  <rect x="62" y="111" width="26" height="2" fill="#22D3EE" fill-opacity=".9"/>
+  <rect x="1166" y="26" width="12" height="3" fill="#FF2E97" fill-opacity=".85"/>
+</svg>
