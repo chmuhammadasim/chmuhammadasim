@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Muhammad Asim Chattha — cyber anime profile banner with a neon kitsune mask" />
+<img src="assets/hero.svg" width="100%" alt="Muhammad Asim Chattha — Software Engineer | Full-Stack, Backend & Cybersecurity Developer (Go, Node.js, React, Docker)" />
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/chmuhammadasim/chmuhammadasim/main/assets/tagline-mobile.svg" />
@@ -13,6 +13,8 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070D)](https://netra-link.com)
 
 </div>
+
+<p align="center"><b>Muhammad Asim Chattha</b> — Software Engineer in Islamabad, Pakistan. I build secure, scalable full-stack and backend systems with <b>Go</b>, <b>Node.js</b>, <b>React</b>, <b>MongoDB</b>, <b>Docker</b> and a strong focus on <b>cybersecurity</b> (PAM, SIEM, VPN, DNS security).</p>
 
 <img src="assets/section-01.svg" width="100%" alt="01 — About me" />
 
@@ -36,7 +38,7 @@ I enjoy turning complex requirements into practical, maintainable solutions — 
 >
 > **Code is a blade — quiet, sharp, precise.**
 
-<img src="assets/section-02.svg" width="100%" alt="02 — What I build" />
+<img src="assets/section-02.svg" width="100%" alt="02 — What I build: application development, backend engineering, cybersecurity, cloud and infrastructure, systems, applied AI" />
 
 - **`01` Application development** — Web applications, APIs, authentication, and mobile apps.
 - **`02` Backend engineering** — Service design, databases, integrations, and performance.
@@ -45,7 +47,7 @@ I enjoy turning complex requirements into practical, maintainable solutions — 
 - **`05` Systems** — Distributed architecture, reliability, and observability.
 - **`06` Applied AI** — Machine learning and intelligent application features.
 
-<img src="assets/section-03.svg" width="100%" alt="03 — Tech stack" />
+<img src="assets/section-03.svg" width="100%" alt="03 — Tech stack: JavaScript, TypeScript, Go, Python, React, Node.js, MongoDB, PostgreSQL, Docker, Linux, AWS, Flutter" />
 
 **LANGUAGES**
 
